@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+}
+.size{
+    width: 32%;
+    height: 200px;
+    background-color: rgb(247, 234, 176);
+}
+.BackHomecolor{
+    /*background-color: rgb(185, 157, 29);*/
+}
+.BackHome{
+    width: 26%;
+    /*background-color: rgb(255, 247, 211);*/
+}
+.tbgcolor{
+    background-color: rgb(185, 157, 29);
+    padding: 20px;
+    height: 40vh;
+}
+.tbgcolor1{
+    background-color: rgb(97, 81, 10);
+    height: 100%;
+}
+.sidenav{
+    width: 20%;
+    height: 100%;
+    background-color: rgb(36, 54, 145);
+}
+.contentcont{
+    width: 75%;
+    height: 100%;
+    background-color: blue;
+}
+.dropdown{
+    width: 20%;
+    height: 20px;
+    background-color: rgb(29, 185, 146);
+}
+.insize{
+    width: 100%;
+    height: 75%;
+    box-sizing: border-box;
+    background-color: rgb(255, 247, 211);
+}
+.txtstyle{
+    text-decoration: none;
+}
+.form-cont{
+    width: 35vw;
+    height: 40vh;
+    background-color: rgb(143, 100, 243);
+}
