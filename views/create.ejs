@@ -1,0 +1,16 @@
+<%- include("partials/header.ejs") %>
+
+    <div class="container-lg m-2 tbgcolor">
+        <div class="d-flex flex-row justify-content-between form-cont">
+            <div> <h2> Create Post </h2></div>
+            <div>
+                <form action="/create" method="post">
+                    <textarea class="form-control" id="content" name="content" rows="5" cols="33"placeholder="Enter content here"></textarea>
+                    <button type="submit" class="btn btn-primary">Create Post</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+<%- include("partials/footer.ejs") %>
+ 

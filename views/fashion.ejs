@@ -1,0 +1,50 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container-lg tbgcolor">
+    <div class="d-flex flex-row tbgcolor1 justify-content-between">
+        <div class="sidenav">
+            <div class="d-flex flex-column justify-content-evenly p-2">
+                <div class=""><a href="/create" class="txtstyle"> create post  </a> </div>
+                <div> create post </div>
+                <div> create post </div>
+            </div>
+        </div>
+
+        <div class="d-flex flex-row contentcont justify-content-between">
+            <div class="d-flex flex-column p-2 size">
+                <div class="align-self-end dropdown">
+                    <div class="dropdown">
+                        <a class="btn btn-secondary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            ...
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/edit">edit post</a></li>
+                            <li><a class="dropdown-item" href="/delete">delete Post</a></li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="insize">
+        
+                </div>
+            </div>
+            <div class="p-2">Flex item 2</div>
+            <div class="p-2">Flex item 3</div>
+        </div>
+    </div>  
+</div>
+
+<div class="container-lg BackHomecolor">
+    <div class="d-flex BackHome">
+            <div class="p-2">
+                <button type="button" class="btn btn-outline-primary">create post</button>
+            </div>
+
+             <div class="p-2">
+                <button type="button" class="btn btn-outline-primary">Back to Home</button>
+            </div>
+    </div>
+</div> 
+
+<%- include("partials/footer.ejs") %>
