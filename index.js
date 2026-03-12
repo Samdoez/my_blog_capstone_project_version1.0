@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url';
 
 const app = express();
 const port = 3000;  
+const posts = [];
 
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static('public'));
@@ -37,12 +38,14 @@ app.listen(port, () => {
 });
 
 function submitHandler(req, res) {
-    res.render("fashion.ejs");
+    res.render("fashion.ejs", { blogPosts: posts });
 }
+
 function createHandler(req, res) {
-    //when i click on submit it shoulld add a new div 
+    //when i click on submit it should add a new div 
     // with a new content to what we have on ground
 
-    let content = req.body.name;
-    $(".contentcont").append("<div class='p-2'>Flex item 4</div>");
+    let content = req.body.content;
+    posts.push(content);
+    res.redirect('/fashion');
 }
